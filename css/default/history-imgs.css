@@ -1,0 +1,65 @@
+/* style of images of history of default width */
+@media (min-width: 1024px) {
+    #history-imgs {
+        width: 1000px;
+        height: auto;
+        margin: 0 auto;
+        background-color: transparent;
+        display: grid;
+        grid-template-areas:
+            "logImgA logImgB"
+            "logImgC logImgD"
+            "logImgE .";
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: repeat(3, 1fr);
+        gap: 10px;
+        overflow: hidden;
+    }
+
+    .img-container-of-history {
+        width: 100%;
+        aspect-ratio: 1;
+        /* border: 1px solid #000; */
+        user-select: none;
+    }
+
+    .imgh-a {
+        grid-area: logImgA;
+        background-image: url('../../src/history-imgs/img03.jpg');
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+
+    .imgh-b {
+        grid-area: logImgB;
+        background-image: url('../../src/history-imgs/img04.jpg');
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+
+    .imgh-c {
+        grid-area: logImgC;
+        background-image: url('../../src/history-imgs/img05.jpg');
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+
+    .imgh-d {
+        grid-area: logImgD;
+        background-image: url('../../src/history-imgs/img06.jpg');
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+
+    .imgh-e {
+        grid-area: logImgE;
+        background-image: url('../../src/history-imgs/img07.jpg');
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+}
