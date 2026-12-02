@@ -1,0 +1,55 @@
+/* style of images of history of mobile width */
+@media (max-width: 1023px) {
+    #history-imgs {
+        width: 90%;
+        height: auto;
+        margin: 0 auto;
+        background-color: transparent;
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+        overflow: hidden;
+    }
+
+    .img-container-of-history {
+        width: 100%;
+        aspect-ratio: 3 / 2;
+        /* border: 1px solid #000; */
+        user-select: none;
+    }
+
+    .imgh-a {
+        background-image: url('../../src/history-imgs/img03.jpg');
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+
+    .imgh-b {
+        background-image: url('../../src/history-imgs/img04.jpg');
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+
+    .imgh-c {
+        background-image: url('../../src/history-imgs/img05.jpg');
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+
+    .imgh-d {
+        background-image: url('../../src/history-imgs/img06.jpg');
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+
+    .imgh-e {
+        background-image: url('../../src/history-imgs/img07.jpg');
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+}
